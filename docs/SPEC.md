@@ -136,6 +136,7 @@ per-room occupancy.
 | Arrival threshold | 10 km or 20 min | Distance or travel time from which preheating starts |
 | Departure delay | 10 min | Wait before the house state changes after the last person leaves |
 | Arrival delay | 0 min | Wait before someone counts as arrived |
+| House occupancy | none | Optional binary sensor for the whole house. Off gives *far*, every other state gives *home*. Takes precedence over people and presence sensors. Guest mode keeps the house home. |
 | Presence sensors | none | mmWave / motion / switches keep the house state *home* |
 | Room occupancy | off | The room goes to eco after X minutes without occupancy (30 by default); it follows the schedule again after Y minutes of presence without a break (0 by default = at once; a shorter presence keeps eco and the count starts again); while the house is gone (far, nearby, Away, Vacation) it does not count: on the way back (arriving, vacation preheating) the room counts as occupied, and its count starts again when someone is home (#52) |
 | Guest mode | off | Forces *home*, with optional automatic expiry; wins over every vacation (mode, dates, automatic), which goes on when it is turned off |

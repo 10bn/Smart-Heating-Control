@@ -18,8 +18,8 @@ De ce trei stări: cine e la muncă în oraș se poate întoarce repede, deci ca
 nu trebuie să se răcească prea mult (`eco`). Cu toată lumea plecată din oraș,
 poate scădea mai mult (`away`).
 
-Fără nicio zonă apropiată, există doar *acasă* și *departe*. Fără nicio
-persoană, starea casei e mereu *acasă* și decide doar programul.
+Fără zone apropiate, există doar *acasă* și *departe*. Când câmpurile
+*Persoane* și *Ocuparea locuinței* sunt goale, casa este considerată ocupată.
 
 ## Cum se stabilește starea fiecărei persoane
 
@@ -53,6 +53,13 @@ pornire), starea casei e *acasă*, ca să nu fie frig.
 starea casei e *aproape* (`eco`). Când vine și Maria, starea casei e *acasă* (programul).
 
 ## Senzori de prezență și modul oaspeți
+
+- **Ocuparea locuinței** este opțională. Alege un singur senzor binar care
+  reprezintă întreaga locuință. Pornit înseamnă *acasă*. Doar oprit înseamnă
+  *departe*. Dacă senzorul lipsește sau starea lui este necunoscută ori
+  indisponibilă, se consideră că este cineva acasă. Se aplică întârzierile
+  la plecare și la sosire. Modul oaspeți păstrează starea *acasă*. Golește
+  câmpul pentru a folosi din nou persoanele, zonele și senzorii de prezență.
 
 - **Senzori de prezență** (mmWave, mișcare, un `input_boolean`): cât e pornit
   oricare dintre ei, starea casei e *acasă*. Util pentru cine nu are telefon (copii,

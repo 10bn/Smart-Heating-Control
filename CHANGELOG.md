@@ -7,6 +7,14 @@ GitHub releases.
 
 ## Unreleased
 
+- **House occupancy** is an optional binary sensor for the whole house. A
+  confirmed off selects *far*; an active, missing or unavailable sensor selects
+  *home*. Guest mode and the configured arrival and departure delays still apply.
+- **Upgrading from fork 2.7.1.1:** if you used a single household helper under
+  *Presence sensors* to trigger away, move it to *House occupancy* in the
+  house's *Presence* options and save. No sensor is promoted automatically.
+  With the new field empty, motion sensors only assert presence while active.
+
 ## 2.7.1.1 – Fork release
 
 ### Fixed

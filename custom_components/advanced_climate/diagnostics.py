@@ -9,6 +9,7 @@ from homeassistant.core import HomeAssistant
 
 from . import AdvancedClimateConfigEntry
 from .const import (
+    CONF_HOUSE_OCCUPANCY,
     CONF_NEARBY_ZONES,
     CONF_NOTIFY_CRITICAL,
     CONF_NOTIFY_INFO,
@@ -33,6 +34,7 @@ TO_REDACT = {
     # The people, their zones and the sensors that follow them.
     CONF_PERSONS,
     "person_classes",
+    CONF_HOUSE_OCCUPANCY,
     CONF_NEARBY_ZONES,
     CONF_PROXIMITY_DISTANCE,
     CONF_PROXIMITY_DIRECTION,
