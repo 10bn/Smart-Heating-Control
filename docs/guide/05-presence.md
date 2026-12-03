@@ -19,8 +19,8 @@ Why three states: if you are at work in town, you may be back in 30 minutes,
 so the house should not cool down too much (`eco`). If you have left town, it
 can go lower (`away`).
 
-Without nearby zones there is only *home* and *far*. Without people, the house state
-is always *home* and only the schedule decides.
+Without nearby zones there is only *home* and *far*. With both *People* and
+*House occupancy* empty, the house defaults to *home*.
 
 ## How every person is classified
 
@@ -53,6 +53,13 @@ the house state is *nearby* (`eco`). When Maria comes too, the house state is *h
 schedule).
 
 ## Presence sensors and guest mode
+
+- **House occupancy** is optional. Select one binary sensor if it represents
+  everyone in the house. While it is on, the house is *home*. An explicit off
+  gives *far*. A missing, unknown or unavailable sensor counts as *home*. The
+  arrival and departure delays still apply. In this mode people, nearby zones
+  and supplemental presence sensors do not decide the house state. Guest mode
+  still keeps the house home. Clear the field to use people and zones again.
 
 - **Presence sensors** (mmWave, motion, an `input_boolean`): while any of them
   is on, the house state is *home*. Useful for people without a phone (children,
