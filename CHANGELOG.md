@@ -7,6 +7,12 @@ GitHub releases.
 
 ## Unreleased
 
+### Fixed
+
+- A house using only presence sensors can now follow the away level when every
+  sensor explicitly reports off. An active, missing or unavailable sensor keeps
+  a sensor-only house home. Guest mode still takes precedence.
+
 ## 2.7.1 – 2026-12-02
 
 ### New
