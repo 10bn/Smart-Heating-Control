@@ -7,6 +7,8 @@ GitHub releases.
 
 ## Unreleased
 
+## 2.7.1.1 – Fork release
+
 ### Fixed
 
 - A house using only presence sensors can now follow the away level when every
